@@ -28,7 +28,7 @@ classifiers = [
 dependencies = [
     "aiohttp==3.14.5",
     "gunicorn==27.0.1",
-    "uvloop==0.23.0",
+    "uvloop==0.24.0",
 ]
 
 [project.optional-dependencies]
